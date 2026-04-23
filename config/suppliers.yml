@@ -1,0 +1,47 @@
+# Named suppliers actively used by Natixis APAC/ME procurement.
+# Hits on any of these names auto-boost severity +1 in the classifier.
+#
+# Replace / extend this list with the actual vendor master as you roll out.
+
+tier_1:
+  # Cloud & infrastructure
+  - AWS
+  - Microsoft Azure
+  - Google Cloud
+  - Oracle Cloud Infrastructure
+
+  # Market data & trading
+  - Bloomberg
+  - Refinitiv
+  - LSEG
+  - SWIFT
+  - Murex
+  - Calypso
+
+  # Enterprise software
+  - ServiceNow
+  - Salesforce
+  - SAP
+  - Oracle
+  - Workday
+
+  # IT services / outsourcing
+  - Accenture
+  - Tata Consultancy Services
+  - Infosys
+  - Wipro
+  - Capgemini
+  - Cognizant
+
+  # Telecom / connectivity (APAC/ME)
+  - Singtel
+  - PCCW
+  - Etisalat
+  - Du
+  - STC
+
+  # Facilities / travel / corporate services
+  - JLL
+  - CBRE
+  - Amex GBT
+  - CWT

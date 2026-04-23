@@ -1,0 +1,204 @@
+# Keyword taxonomy used by the classifier prompt. Eight categories.
+# Edit freely - this file is sent to Claude as part of the (cached) system prompt,
+# so changes take effect on the next ingest cycle.
+
+categories:
+  supplier_risk:
+    description: Named Tier-1 vendor or operational risk signals
+    keywords:
+      # Cloud & infra
+      - AWS
+      - Microsoft Azure
+      - Google Cloud
+      - Oracle Cloud
+      # Market data / fintech
+      - Bloomberg
+      - Refinitiv
+      - LSEG
+      - SWIFT
+      - Temenos
+      - Murex
+      - Finastra
+      - Calypso
+      - Avaloq
+      - FIS Global
+      - Broadridge
+      # Enterprise SaaS
+      - ServiceNow
+      - Salesforce
+      - Oracle
+      - SAP
+      - IBM
+      - Workday
+      # IT services / outsourcing (big APAC presence)
+      - Accenture
+      - TCS
+      - Tata Consultancy
+      - Infosys
+      - Wipro
+      - Capgemini
+      - Cognizant
+      - HCLTech
+      - NTT Data
+      # Risk signals
+      - data breach
+      - ransomware
+      - outage
+      - bankruptcy
+      - Chapter 11
+      - administration
+      - restructuring
+      - profit warning
+      - acquisition
+      - merger
+      - takeover
+      - CEO steps down
+      - SEC probe
+      - class action
+      - material weakness
+
+  banking_infra:
+    description: Banking market infrastructure and specialist vendors
+    keywords:
+      - core banking
+      - trading platform
+      - market data outage
+      - KYC vendor
+      - AML vendor
+      - custodian
+      - clearing
+      - settlement
+      - CLS
+      - Euroclear
+      - Clearstream
+      - DTCC
+      - T+1
+      - FIX protocol
+
+  commodities_logistics_fx:
+    description: Cost drivers - commodities, shipping, FX
+    keywords:
+      - semiconductor shortage
+      - TSMC
+      - ASML
+      - rare earth
+      - lithium
+      - cobalt
+      - Brent
+      - WTI
+      - LNG
+      - freight rates
+      - Baltic Dry
+      - Red Sea
+      - Suez
+      - Strait of Hormuz
+      - Taiwan Strait
+      - Panama Canal
+      - container rates
+      - Maersk
+      - Hapag-Lloyd
+      - CMA CGM
+      - port strike
+      - USD/JPY
+      - USD/CNY
+      - USD/INR
+      - USD/AED
+      - USD/SAR
+      - oil price
+      - OPEC
+
+  geopolitics_sanctions:
+    description: Geopolitics and sanctions affecting APAC and Middle East
+    keywords:
+      - China sanctions
+      - export controls
+      - entity list
+      - CHIPS Act
+      - Taiwan tension
+      - South China Sea
+      - North Korea
+      - India tariffs
+      - Houthi
+      - Iran sanctions
+      - OFAC
+      - EU sanctions
+      - UK sanctions
+      - UAE FATF
+      - Saudi Vision 2030
+      - GCC
+      - Abraham Accords
+      - Quad
+      - AUKUS
+
+  regulation_compliance:
+    description: Regulation directly affecting procurement and third-party risk
+    keywords:
+      - DORA
+      - third-party risk
+      - TPRM
+      - operational resilience
+      - ICT outsourcing
+      - MAS outsourcing
+      - HKMA SA-2
+      - RBI outsourcing
+      - SAMA cybersecurity
+      - UAE PDPL
+      - PIPL
+      - NIS2
+      - EU AI Act
+      - EU CSRD
+      - modern slavery act
+      - UFLPA
+      - SEC climate rule
+      - Basel
+
+  esg_sustainability:
+    description: ESG, sustainability, and supply-chain ethics
+    keywords:
+      - scope 3
+      - carbon disclosure
+      - CDP
+      - EcoVadis
+      - modern slavery report
+      - Uyghur forced labour
+      - conflict minerals
+      - deforestation
+      - greenwashing
+      - net zero
+
+  cyber_vendor:
+    description: Cybersecurity incidents at vendors or in the supply chain
+    keywords:
+      - supply chain attack
+      - zero-day
+      - CVE-
+      - MOVEit
+      - Okta breach
+      - LastPass
+      - Snowflake incident
+      - MSP breach
+      - SolarWinds
+
+  natixis_peers:
+    description: Natixis, Groupe BPCE, and peer banks
+    keywords:
+      - Natixis
+      - Groupe BPCE
+      - BPCE
+      - Natixis CIB
+      - Natixis IM
+      - Coface
+      - Ostrum
+      - Mirova
+      - Credit Agricole CIB
+      - BNP Paribas
+      - Societe Generale
+      - HSBC
+      - Standard Chartered
+      - DBS
+      - Mizuho
+      - MUFG
+      - Emirates NBD
+      - FAB
+      - Saudi National Bank
+      - SNB

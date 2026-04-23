@@ -1,0 +1,121 @@
+# RSS/Atom feed sources. Each entry: name, url, region (APAC|ME|GLOBAL|SPECIALIST),
+# trust (1-5, used as a tiebreak in scoring).
+#
+# Add or remove feeds freely - no code changes required.
+
+feeds:
+  # --- Global wires & business ---
+  - name: Reuters Business (Google News)
+    url: https://news.google.com/rss/search?q=when:24h+site:reuters.com&hl=en-US&gl=US&ceid=US:en
+    region: GLOBAL
+    trust: 5
+  - name: FT Companies
+    url: https://www.ft.com/companies?format=rss
+    region: GLOBAL
+    trust: 5
+  - name: WSJ Business
+    url: https://feeds.a.dj.com/rss/RSSWSJD.xml
+    region: GLOBAL
+    trust: 5
+  - name: AP Business
+    url: https://apnews.com/hub/business.rss
+    region: GLOBAL
+    trust: 5
+  - name: BBC Business
+    url: https://feeds.bbci.co.uk/news/business/rss.xml
+    region: GLOBAL
+    trust: 4
+
+  # --- APAC ---
+  - name: Nikkei Asia
+    url: https://asia.nikkei.com/rss/feed/nar
+    region: APAC
+    trust: 5
+  - name: South China Morning Post - Business
+    url: https://www.scmp.com/rss/92/feed
+    region: APAC
+    trust: 4
+  - name: The Straits Times - Business
+    url: https://www.straitstimes.com/news/business/rss.xml
+    region: APAC
+    trust: 4
+  - name: Economic Times - Markets
+    url: https://economictimes.indiatimes.com/markets/rssfeeds/1977021501.cms
+    region: APAC
+    trust: 4
+  - name: Yonhap - Economy
+    url: https://en.yna.co.kr/RSS/economy.xml
+    region: APAC
+    trust: 4
+  - name: Taipei Times - Business
+    url: https://www.taipeitimes.com/xml/biz.xml
+    region: APAC
+    trust: 3
+  - name: Jakarta Post - Business
+    url: https://www.thejakartapost.com/rss/business
+    region: APAC
+    trust: 3
+  - name: Bangkok Post - Business
+    url: https://www.bangkokpost.com/rss/data/business.xml
+    region: APAC
+    trust: 3
+
+  # --- Middle East ---
+  - name: The National (UAE) - Business
+    url: https://www.thenationalnews.com/business/rss.xml
+    region: ME
+    trust: 4
+  - name: Arab News - Business
+    url: https://www.arabnews.com/rss.xml
+    region: ME
+    trust: 4
+  - name: Gulf News - Business
+    url: https://gulfnews.com/business/rss.xml
+    region: ME
+    trust: 3
+  - name: Zawya
+    url: https://www.zawya.com/en/rss/all
+    region: ME
+    trust: 3
+  - name: Al Arabiya - Business
+    url: https://english.alarabiya.net/.mrss/en/business.xml
+    region: ME
+    trust: 3
+
+  # --- Specialist: supply chain, shipping, cyber, procurement ---
+  - name: Supply Chain Dive
+    url: https://www.supplychaindive.com/feeds/news/
+    region: SPECIALIST
+    trust: 4
+  - name: Freightwaves
+    url: https://www.freightwaves.com/news/feed
+    region: SPECIALIST
+    trust: 4
+  - name: The Loadstar
+    url: https://theloadstar.com/feed/
+    region: SPECIALIST
+    trust: 4
+  - name: gCaptain
+    url: https://gcaptain.com/feed/
+    region: SPECIALIST
+    trust: 3
+  - name: BleepingComputer
+    url: https://www.bleepingcomputer.com/feed/
+    region: SPECIALIST
+    trust: 4
+  - name: The Register - Security
+    url: https://www.theregister.com/security/headlines.atom
+    region: SPECIALIST
+    trust: 4
+  - name: Spend Matters
+    url: https://spendmatters.com/feed/
+    region: SPECIALIST
+    trust: 3
+
+# NewsAPI keyword queries. Only used if NEWSAPI_KEY is set in .env.
+# Each query runs once per ingest cycle (mind the free-tier quota: 100/day).
+newsapi_queries:
+  - "Natixis OR \"Groupe BPCE\""
+  - "(DORA OR \"third-party risk\") AND (bank OR financial)"
+  - "(AWS OR Azure OR \"Google Cloud\") AND (outage OR breach) AND (Singapore OR Dubai OR India OR \"Hong Kong\")"
+  - "(TSMC OR \"rare earth\" OR semiconductor) AND (export OR sanction OR shortage)"
