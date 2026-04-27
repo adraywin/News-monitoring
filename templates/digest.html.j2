@@ -39,9 +39,9 @@
     <div class="sub">{{ generated_at }} - {{ total }} relevant item(s) from the last {{ window_hours }}h.</div>
 
     {% for section in sections %}
-      {% if section.items %}
-        <h2>{{ section.heading }} ({{ section.items|length }})</h2>
-        {% for item in section.items %}
+      {% if section['items'] %}
+        <h2>{{ section.heading }} ({{ section['items']|length }})</h2>
+        {% for item in section['items'] %}
           <div class="item">
             <div class="hdr">
               <span class="sev sev-{{ item.severity }}">SEV {{ item.severity }}</span>
